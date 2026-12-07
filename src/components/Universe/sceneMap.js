@@ -1,7 +1,6 @@
 import observatory from "../../assets/backgrounds/observatory.webp";
 import abyss from "../../assets/backgrounds/abyss.webp";
 import nebula from "../../assets/backgrounds/nebula.webp";
-import horizon from "../../assets/backgrounds/horizon.webp";
 import spaceVoid from "../../assets/backgrounds/void.webp";
 
 export const sceneMap = [
