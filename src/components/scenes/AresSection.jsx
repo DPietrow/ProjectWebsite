@@ -15,8 +15,13 @@ export default function AresSection() {
                     and market signals to uncover pricing trends and investment insights.
                 </p>
 
-                <a className="project-link" href="https://ares-project.com" target="_blank">
-                    ares-project.com
+                <a
+                    className="project-link"
+                    href="https://www.ares-project.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    www.ares-project.com
                 </a>
 
                 <div className="project-stack">
