@@ -1,6 +1,6 @@
 .constellation-wrapper {
     position: relative;
-    width: min(920px, 92vw);
+    width: min(920px, 100%);
     aspect-ratio: 1;
     margin: 0 auto;
 }

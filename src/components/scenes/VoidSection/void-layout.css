@@ -14,7 +14,7 @@
 }
 
 .void-content {
-    width: min(1200px, 92vw);
+    width: min(1200px, 100%);
     margin: 0 auto;
 
     display: flex;
@@ -88,7 +88,7 @@
 .constellation-wrapper {
     
     position: relative;
-    width: min(920px, 92vw);
+    width: min(920px, 100%);
     aspect-ratio: 1;
 
     margin: 0 auto;
@@ -100,6 +100,6 @@
 
 /* CONTACT */
 .contact-panel {
-    width: min(1280px, 92vw);
+    width: min(1280px, 100%);
     margin: 140px auto 0 auto;
 }
