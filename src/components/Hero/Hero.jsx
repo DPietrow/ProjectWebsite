@@ -1,4 +1,5 @@
 import "./hero.css";
+import { scrollBehavior } from "../../motion";
 
 export default function Hero() {
   return (
@@ -25,7 +26,7 @@ export default function Hero() {
           onClick={() =>
             document
               .getElementById("constellation")
-              ?.scrollIntoView({ behavior: "smooth" })
+              ?.scrollIntoView({ behavior: scrollBehavior() })
           }
         >
           <span>Begin the journey</span>

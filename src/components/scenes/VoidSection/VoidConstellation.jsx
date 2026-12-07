@@ -1,4 +1,5 @@
 import "./constellation.css";
+import { scrollBehavior } from "../../../motion";
 
 const stars = [
     { id: "apollo", x: 500, y: 170 },
@@ -26,7 +27,7 @@ export default function VoidConstellation() {
 
     function navigate(id) {
         document.getElementById(id)?.scrollIntoView({
-            behavior: "smooth",
+            behavior: scrollBehavior(),
             block: "start"
         });
     }

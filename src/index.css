@@ -42,7 +42,7 @@ body {
 
 /* REMOVE SPACING ARTIFACTS */
 .spacer {
-    height: 80vh;
+    height: 35vh;   /* was 80vh: same transitions, about half the scrolling */
 }
 
 /* VOID SAFETY */
@@ -53,4 +53,16 @@ body {
 /* TEXT RESET */
 h1,h2,h3,h4,h5,h6,p {
     margin: 0;
+}
+/* Visitors who turn off animations in their OS settings get a still page: no CSS
+   animation or transition, and jumps instead of smooth scrolling (see src/motion.js). */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

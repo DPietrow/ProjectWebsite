@@ -1,4 +1,5 @@
 import "./constellation.css";
+import { scrollBehavior } from "../../../motion";
 
 const stars = [
     { id: "apollo", x: 500, y: 170, title: "APOLLO", subtitle: "RAG Assistant" },
@@ -26,7 +27,7 @@ export default function StarField() {
 
     function navigate(id) {
         document.getElementById(id)?.scrollIntoView({
-            behavior: "smooth",
+            behavior: scrollBehavior(),
             block: "start"
         });
     }
