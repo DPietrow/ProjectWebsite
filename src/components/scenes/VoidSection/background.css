@@ -16,7 +16,7 @@
     position: absolute;
     inset: 0;
 
-    background-image: url("/assets/backgrounds/void.png");
+    background-image: none; /* the full-screen void scene layer provides this backdrop; a section-sized copy showed hard edges (and its old absolute path 404ed) */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

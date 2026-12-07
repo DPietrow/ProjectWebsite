@@ -1,5 +1,5 @@
 import "./hero.css";
-import { scrollBehavior } from "../../motion";
+import { navigateTo } from "../../motion";
 
 export default function Hero() {
   return (
@@ -23,11 +23,7 @@ export default function Hero() {
 
         <button
           className="scroll-indicator"
-          onClick={() =>
-            document
-              .getElementById("constellation")
-              ?.scrollIntoView({ behavior: scrollBehavior() })
-          }
+          onClick={() => navigateTo("constellation")}
         >
           <span>Begin the journey</span>
           <span className="arrow">↓</span>
