@@ -1,7 +1,6 @@
 import observatory from "../../assets/backgrounds/observatory.webp";
 import abyss from "../../assets/backgrounds/abyss.webp";
 import nebula from "../../assets/backgrounds/nebula.webp";
-import horizon from "../../assets/backgrounds/horizon.webp";
 import spaceVoid from "../../assets/backgrounds/void.webp";
 
 export const sceneMap = [
@@ -30,9 +29,9 @@ export const sceneMap = [
         bg: abyss
     },
     {
-        id: "athena",
-        scene: "upcoming",
-        label: "Athena",
+        id: "argus",
+        scene: "investment_agent",
+        label: "Argus",
         bg: nebula
     },
     {
