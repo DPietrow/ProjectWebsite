@@ -4,8 +4,9 @@
     z-index: -5;
     overflow: hidden;
 
-    transition: filter 0.6s ease, transform 0.6s ease;
-    will-change: filter, transform;
+    /* No CSS transitions here: Universe.jsx eases these values every frame, and a
+       transition on top restarted on each write and lagged behind. */
+    will-change: transform;
 }
 
 /* DARKNESS LAYER */
@@ -22,8 +23,17 @@
     );
 
     opacity: 0;
-    transition: opacity 0.25s linear;
     z-index: 2;
+}
+
+/* DIMMING (replaces a full-screen brightness filter: same look, no per-frame repaint) */
+.universe-dim {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: #000;
+    opacity: 0;
+    z-index: 50; /* above every scene layer (they use 0-6), like the old filter */
 }
 
 /* BACKGROUND SCENES */
@@ -61,6 +71,4 @@
     background-position: center;
 
     will-change: opacity;
-
-    transition: opacity 0.2s linear;
 }
