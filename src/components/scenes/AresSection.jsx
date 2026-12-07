@@ -19,6 +19,10 @@ export default function AresSection() {
                     ares-project.com
                 </a>
 
+                <div className="project-stack">
+                    React · Flask · LightGBM · scikit-learn · pandas · Vercel · Render
+                </div>
+
                 <div className="project-grid">
 
                     <div className="project-card">

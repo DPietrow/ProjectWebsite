@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./universe.css";
 import { sceneMap } from "./sceneMap";
+import { prefersReducedMotion } from "../../motion";
 
 const lerp = (a, b, t) => a + (b - a) * t;
 
@@ -15,6 +16,9 @@ export default function Universe() {
     const layers = useRef([]);
 
     useEffect(() => {
+
+        // Reduced motion: backgrounds follow the scroll position directly (no trailing glide).
+        const glide = prefersReducedMotion() ? 1 : 0.035;
 
         const render = () => {
 
@@ -31,7 +35,7 @@ export default function Universe() {
 
             target.current = Math.min(Math.max(scrollProgress, 0), 1);
 
-            camera.current = lerp(camera.current, target.current, 0.035);
+            camera.current = lerp(camera.current, target.current, glide);
 
             const cam = camera.current;
             const total = sceneMap.length;

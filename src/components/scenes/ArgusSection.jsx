@@ -26,6 +26,10 @@ export default function ArgusSection() {
                     github.com/DPietrow/Always-On-Investment-Agent
                 </a>
 
+                <div className="project-stack">
+                    Python · PostgreSQL + pgvector · Claude API · Ollama · Discord · Windows Task Scheduler
+                </div>
+
                 <div className="project-grid">
 
                     <div className="project-card">

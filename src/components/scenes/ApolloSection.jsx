@@ -19,6 +19,10 @@ export default function ApolloSection() {
                     apollo-assistant.com
                 </a>
 
+                <div className="project-stack">
+                    React · Tailwind · Flask · PostgreSQL + pgvector · OpenAI · Sentence Transformers · PyMuPDF
+                </div>
+
                 <div className="project-grid">
 
                     <div className="project-card">

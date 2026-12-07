@@ -45,7 +45,8 @@
     font-size: 1.2rem;
     line-height: 1.8;
 
-    color: rgba(170, 180, 192, 0.9);
+    color: rgba(214, 221, 230, 0.95);
+    text-shadow: 0 1px 14px rgba(0, 0, 0, 0.7);
 
     max-width: 600px;
 }

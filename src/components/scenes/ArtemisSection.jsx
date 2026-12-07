@@ -18,6 +18,10 @@ export default function ArtemisSection() {
                     agentteam.aiengineering.team
                 </a>
 
+                <div className="project-stack">
+                    Python · Flask · Claude API · MCP · Docker sandbox · SQLite · React + TypeScript · Tailwind
+                </div>
+
                 <div className="project-grid">
 
                     <div className="project-card">
