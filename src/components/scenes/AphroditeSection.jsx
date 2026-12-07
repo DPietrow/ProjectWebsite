@@ -19,6 +19,10 @@ export default function AphroditeSection() {
                     aphrodite-project.com
                 </a>
 
+                <div className="project-stack">
+                    React · Recharts · React Flow · Flask · XGBoost · scikit-learn · pandas
+                </div>
+
                 <div className="project-grid">
 
                     <div className="project-card">
