@@ -4,7 +4,7 @@ import ApolloSection from "./components/scenes/ApolloSection";
 import AphroditeSection from "./components/scenes/AphroditeSection";
 import AresSection from "./components/scenes/AresSection";
 import ArtemisSection from "./components/scenes/ArtemisSection";
-import AthenaSection from "./components/scenes/AthenaSection";
+import ArgusSection from "./components/scenes/ArgusSection";
 import VoidSection from "./components/scenes/VoidSection/VoidSection";
 import AboutSection from "./components/scenes/AboutSection";
 
@@ -39,7 +39,7 @@ function App() {
                     <AresSection />
                     <section className="spacer" />
 
-                    <AthenaSection />
+                    <ArgusSection />
                     <section className="spacer" />
 
                     <ArtemisSection />

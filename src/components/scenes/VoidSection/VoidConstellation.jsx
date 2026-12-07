@@ -5,7 +5,7 @@ const stars = [
     { id: "observatory", x: 220, y: 360 },
     { id: "aphrodite", x: 780, y: 360 },
     { id: "ares", x: 170, y: 720 },
-    { id: "athena", x: 830, y: 720 },
+    { id: "argus", x: 830, y: 720 },
     { id: "artemis", x: 500, y: 920 }
 ];
 
@@ -13,9 +13,9 @@ const lines = [
     ["apollo", "observatory"],
     ["apollo", "aphrodite"],
     ["observatory", "ares"],
-    ["aphrodite", "athena"],
+    ["aphrodite", "argus"],
     ["ares", "artemis"],
-    ["athena", "artemis"]
+    ["argus", "artemis"]
 ];
 
 function pos(id) {

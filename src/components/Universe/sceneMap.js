@@ -30,9 +30,9 @@ export const sceneMap = [
         bg: abyss
     },
     {
-        id: "athena",
-        scene: "upcoming",
-        label: "Athena",
+        id: "argus",
+        scene: "investment_agent",
+        label: "Argus",
         bg: nebula
     },
     {
